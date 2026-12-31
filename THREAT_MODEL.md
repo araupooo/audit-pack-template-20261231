@@ -1,2 +1,2 @@
 # Threat Model
-OFFER_AUDIT: misread fields, stale data, spoofed sources. Synthetic.
+ACCOUNT_DELETE_AUDIT: misread fields, stale data, spoofed sources. Synthetic.
