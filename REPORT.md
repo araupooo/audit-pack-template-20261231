@@ -1,4 +1,4 @@
-# MANIFEST_AUDIT
-Primary: https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/server-info-methods/manifest
+# PERMISSIONED_DOMAIN_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/transactions/types/permissioneddomainset
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: public_key, master_key, sequence, domain, revoked_flag, signature_field
+Cases: domain_set, domain_delete, accepted_credentials, domain_id, owner_field, credential_gate
