@@ -1,11 +1,11 @@
-OFFER_AUDIT
-https://xrpl.org/docs/references/protocol/transactions/types/offercreate
-offer_create
-offer_cancel
-taker_gets
-taker_pays
-expiration
-offer_sequence
+ACCOUNT_DELETE_AUDIT
+https://xrpl.org/docs/references/protocol/transactions/types/accountdelete
+account_delete
+destination
+destination_tag
+sequence_age
+object_blockers
+fee_burn
 
 
 
