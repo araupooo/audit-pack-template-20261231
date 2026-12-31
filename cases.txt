@@ -1,11 +1,11 @@
-ACCOUNT_DELETE_AUDIT
-https://xrpl.org/docs/references/protocol/transactions/types/accountdelete
-account_delete
-destination
-destination_tag
-sequence_age
-object_blockers
-fee_burn
+PATH_FIND_AUDIT
+https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/path-and-order-book-methods/ripple_path_find
+path_find
+source_amount
+destination_amount
+alternatives
+path_steps
+liquidity
 
 
 
