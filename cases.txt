@@ -1,11 +1,11 @@
-LENDING_AUDIT
-https://xrpl.org/docs/references/protocol/transactions/types/loanbrokerset
-loan_broker_set
-loan_set
-loan_pay
-loan_delete
-interest_rate
-cover_available
+MPTOKEN_AUDIT
+https://xrpl.org/docs/references/protocol/transactions/types/mptokenissuancecreate
+mptoken_create
+mptoken_authorize
+mptoken_destroy
+issuance_id
+transfer_fee
+maximum_amount
 
 
 
