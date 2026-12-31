@@ -1,2 +1,2 @@
 # Threat Model
-MPTOKEN_AUDIT: misread fields, stale data, spoofed sources. Synthetic.
+OFFER_AUDIT: misread fields, stale data, spoofed sources. Synthetic.
