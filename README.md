@@ -1,2 +1,1 @@
-# audit-pack-template-20261231
-Audit pack template
+# Audit Pack Synthetic model. Rerun python3 check.py
