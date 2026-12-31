@@ -1,4 +1,4 @@
-# LENDING_AUDIT
-Primary: https://xrpl.org/docs/references/protocol/transactions/types/loanbrokerset
+# MPTOKEN_AUDIT
+Primary: https://xrpl.org/docs/references/protocol/transactions/types/mptokenissuancecreate
 Synthetic model, not a live node. Rerun python3 check.py
-Cases: loan_broker_set, loan_set, loan_pay, loan_delete, interest_rate, cover_available
+Cases: mptoken_create, mptoken_authorize, mptoken_destroy, issuance_id, transfer_fee, maximum_amount
