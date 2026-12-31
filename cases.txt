@@ -1,11 +1,11 @@
-PATH_FIND_AUDIT
-https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/path-and-order-book-methods/ripple_path_find
-path_find
-source_amount
-destination_amount
-alternatives
-path_steps
-liquidity
+ACCOUNT_LINES_AUDIT
+https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/account_lines
+lines_balance
+limit_field
+peer_field
+quality_in
+quality_out
+freeze_peer
 
 
 
