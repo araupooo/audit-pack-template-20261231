@@ -1,11 +1,11 @@
-PERMISSIONED_DOMAIN_AUDIT
-https://xrpl.org/docs/references/protocol/transactions/types/permissioneddomainset
-domain_set
-domain_delete
-accepted_credentials
-domain_id
-owner_field
-credential_gate
+VAULT_AUDIT
+https://xrpl.org/docs/references/protocol/transactions/types/vaultcreate
+vault_create
+vault_deposit
+vault_withdraw
+asset_field
+shares
+loss_unrealized
 
 
 
